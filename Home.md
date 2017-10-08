@@ -1,4 +1,4 @@
-**Additional Features for the theme - _[Source](http://kuangqi.me/tricks/hexo-banner-auto-switcher/)_ [Link](http://kuangqi.me/tricks/enable-table-of-contents-on-hexo/)**
+**Additional Features for the Theme - _[Source](http://kuangqi.me/tricks/hexo-banner-auto-switcher/) [Link](http://kuangqi.me/tricks/enable-table-of-contents-on-hexo/)_**
 ## Switch Banner Image
     <script> 
         <% if (theme.switch_banner){ %>
