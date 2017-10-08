@@ -10,7 +10,8 @@
         <% } %>
     </script>
 * Save code to **../layout/_partial/switch-banner.ejs**
-* Place your banner images in **../source/css/images/**
+* Place your banner images in **../source/css/images/** (_Suggestion: <300 KB each one_)
 * Add `banner_count: x` (actual number of images) to **_config.yml** of the theme
 * Add `<%- partial('switch-banner') %>` to **../layout/_partial/header.ejs**
-* Delete **../source/css/_partial/header.styl** 
+* Delete `url(banner-url)` of banner background property (_line 39_) in  **../source/css/_partial/header.styl**
+
