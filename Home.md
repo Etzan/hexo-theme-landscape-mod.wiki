@@ -47,4 +47,4 @@
              list-style-type none
          .toc-child 
            margin-left 1em
-* Don't forget add `toc: true` to the [front-matter](https://hexo.io/docs/front-matter.html) if you want to set table of contents to the post you writing
+* Don't forget add `toc: true` to the [front-matter](https://hexo.io/docs/front-matter.html) if you want to set table of contents to the post you writing!
