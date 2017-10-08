@@ -1,4 +1,4 @@
-#Additional Features
+# Additional Features
 ## Switch Banner Image - _[Source Link](http://kuangqi.me/tricks/hexo-banner-auto-switcher/)_
     <script> 
         <% if (theme.switch_banner){ %>
