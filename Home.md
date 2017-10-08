@@ -1,6 +1,6 @@
 ## Google APIs Replacement for Mainland China
-http://mirrors.tuna.tsinghua.edu.cn/adobe-fonts/source-code-pro/source-code-pro.css
-http://cdn.bootcss.com/jquery/2.0.3/jquery.min.js
+//mirrors.tuna.tsinghua.edu.cn/adobe-fonts/source-code-pro/source-code-pro.css
+//cdn.bootcss.com/jquery/2.0.3/jquery.min.js
 
 ## Comment Feature
 For PRC or ROK user, [LiveRe](https://livere.com/) is a good choice to replace Default comment hosting service.
