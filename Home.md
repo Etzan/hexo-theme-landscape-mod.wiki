@@ -1,5 +1,13 @@
-**Additional Features for the Theme - _[Source](http://kuangqi.me/tricks/hexo-banner-auto-switcher/) [Link](http://kuangqi.me/tricks/enable-table-of-contents-on-hexo/)_**
-## Switch Banner Image
+## Google APIs Replacement for Mainland China
+https://mirrors.tuna.tsinghua.edu.cn/adobe-fonts/source-code-pro/source-code-pro.css
+https://cdn.bootcss.com/jquery/2.0.3/jquery.min.js
+
+## Comment Feature
+For PRC or ROK user, [LiveRe](https://livere.com/) is a good choice to replace Default comment hosting service.
+
+# Additional Features for the Theme
+### Source Link: _[*1](http://kuangqi.me/tricks/hexo-banner-auto-switcher/) [*2](http://kuangqi.me/tricks/enable-table-of-contents-on-hexo/)_
+## 1. Switch Banner Image
     <script> 
         <% if (theme.switch_banner){ %>
         var d = new Date();
@@ -15,7 +23,7 @@
 * Add `banner_count: x` (actual number of images) to **_config.yml** of the theme
 * Add `<%- partial('switch-banner') %>` to **../layout/_partial/header.ejs**
 * Delete `url(banner-url)` of banner background property (_line 39_) in **../source/css/_partial/header.styl**
-## Table of Contents
+## 2. Table of Contents
     <% if (!index && post.toc){ %>
       <div id="toc" class="toc-article">
         <strong class="toc-title">Contents</strong>
