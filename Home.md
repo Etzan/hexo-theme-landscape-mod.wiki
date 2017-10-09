@@ -1,3 +1,17 @@
+## Optional Service for Share-box
+    // LinkedIn
+    <a href="https://www.linkedin.com/shareArticle?url=' + encodedUrl + '" class="article-share-linkedin" target="_blank" title="LinkedIn"></a>
+    // Tencent
+    <a href="http://connect.qq.com/widget/shareqq/index.html?url=' + encodedUrl + '" class="article-share-qq" target="_blank" title="QQ - TIM"></a>
+    <a href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=' + encodedUrl + '" class="article-share-qq" target="_blank" title="Qzone"></a>
+    // QR Code
+    <a href="http://qr.liantu.com/api.php?text=' + encodedUrl + '" class="article-share-nowechat" target="_blank" title="QRcode"></a>
+    // Weibo
+    <a href="http://service.weibo.com/share/share.php?url=' + encodedUrl + '" class="article-share-weibo" target="_blank" title="Weibo"></a>
+    // Renren
+    <a href="http://share.renren.com/share/buttonshare.do?link=' + encodedUrl + '" class="article-share-renren" target="_blank" title="Renren"></a>
+You can find style and color scheme for share-box here: [Hexo-theme-paperbox](https://github.com/sun11/hexo-theme-paperbox/blob/master/source/css/_partial/article.styl) (_line 360 - 444_)
+
 ## Google APIs Replacement for Mainland China
 * mirrors.tuna.tsinghua.edu.cn/adobe-fonts/source-code-pro/source-code-pro.css
 * cdn.bootcss.com/jquery/2.0.3/jquery.min.js
@@ -5,8 +19,8 @@
 ## Comment Feature
 For PRC or ROK user, [LiveRe](https://livere.com/) is a good choice to replace Default comment hosting service.
 
-# Additional Features for the Theme
-### Source Link: _[*1](http://kuangqi.me/tricks/hexo-banner-auto-switcher/) [*2](http://kuangqi.me/tricks/enable-table-of-contents-on-hexo/)_
+# Additional Feature
+### Source Link: _[1*](http://kuangqi.me/tricks/hexo-banner-auto-switcher/) [2*](http://kuangqi.me/tricks/enable-table-of-contents-on-hexo/)_
 ## 1. Switch Banner Image
     <script> 
         <% if (theme.switch_banner){ %>
