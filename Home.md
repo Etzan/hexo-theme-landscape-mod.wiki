@@ -78,3 +78,12 @@ For PRC or ROK users, [LiveRe](https://livere.com/) is a good choice to replace 
 <a href="http://share.renren.com/share/buttonshare.do?link=' + encodedUrl + '" class="article-share-renren" target="_blank" title="Renren"></a>
 ```
 You can find style and color scheme for share-box here: [Hexo-theme-paperbox](https://github.com/sun11/hexo-theme-paperbox/blob/master/source/css/_partial/article.styl) (_line 360 - 444_)
+
+## 6. Date Format
+* In **..\layout\_partial\archive-post.ejs** (_line 4_)
+  * `date_format: 'MMM D'` e.g. **`Dec 25`** _*Default_
+  * `date_format: 'MM-DD'` e.g. **`12-25`** _*Suggestion_
+* **..\layout\_widget\archive.ejs** (_line 5_)
+  * `<%- list_archives({show_count: theme.show_count, type: theme.archive_type}) %>` _*Default_
+  * `<%- list_archives({format: 'YYYY-MM'}) %>` _*Suggestion_
+* [More details](https://www.npmjs.com/package/dateformat)
