@@ -1,5 +1,7 @@
 # Additional Features
-**Source Link: _Blog_ - [_The Bloom of Youth_](http://kuangqi.me)  [_<1>_](http://kuangqi.me/tricks/hexo-banner-auto-switcher/) [_<2>_](http://kuangqi.me/tricks/enable-table-of-contents-on-hexo/)**
+### Source Link:
+* **Blog - _The Bloom of Youth_ [_<1>_](http://kuangqi.me/tricks/hexo-banner-auto-switcher/) [_<2>_](http://kuangqi.me/tricks/enable-table-of-contents-on-hexo/)**
+* **Blog - _Zespia_ [_<7>_](https://zespia.tw/)**
 ## 1. Switch Banner Image
 ```js
 <script> 
@@ -87,3 +89,35 @@ You can find style and color scheme for share-box here: [Hexo-theme-paperbox](ht
   * `<%- list_archives({show_count: theme.show_count, type: theme.archive_type}) %>` (_*Default_)
   * `<%- list_archives({format: 'YYYY-MM'}) %>` (_*Suggestion_)
 * [More details](https://www.npmjs.com/package/dateformat)
+
+## 7. Logo
+Insert a logo image
+```css
+/* Example */
+#logo-wrap 
+    width: 50px
+    height: 50px
+    position: absolute
+    top: 50%
+    left: 50%
+    margin-top: -25px
+    margin-left: -25px
+
+#logo
+    text-indent: 100%
+    white-space: nowrap
+    overflow: hidden
+    width: 50px
+    height: 50px
+    display: block
+    background-repeat: no-repeat
+    -webkit-background-size: 50px
+    -moz-background-size: 50px
+    background-size: 50px
+    background-image: url(images/yourlogo.png)
+    background-image: url(images/yourlogo.svg),none
+    -webkit-background-size: 50px
+    -moz-background-size: 50px
+    background-size: 50px
+```
+You may comment out `<h2 id="subtitle-wrap">...</h2>` property for conflictless.
