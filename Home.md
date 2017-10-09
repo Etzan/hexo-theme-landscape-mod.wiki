@@ -55,7 +55,8 @@
 * cdn.bootcss.com/jquery/2.0.3/jquery.min.js
 
 ## 4. Comment Service
-For PRC or ROK users, [LiveRe](https://livere.com/) is a good choice to replace the default comment hosting service (Disqus).
+For PRC or ROK users, [LiveRe](https://livere.com/) is a good choice to replace the default comment hosting service -
+ [Disqus](https://disqus.com/).
 
 ## 5. Optional Social Networking for Share-box
     // LinkedIn
