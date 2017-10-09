@@ -54,10 +54,10 @@
 * mirrors.tuna.tsinghua.edu.cn/adobe-fonts/source-code-pro/source-code-pro.css
 * cdn.bootcss.com/jquery/2.0.3/jquery.min.js
 
-## 4. Comment Feature
+## 4. Comment Service
 For PRC or ROK user, [LiveRe](https://livere.com/) is a good choice to replace Default comment hosting service.
 
-## 5. Optional Service for Share-box
+## 5. Optional Social Networking for Share-box
     // LinkedIn
     <a href="https://www.linkedin.com/shareArticle?url=' + encodedUrl + '" class="article-share-linkedin" target="_blank" title="LinkedIn"></a>
     // Tencent
