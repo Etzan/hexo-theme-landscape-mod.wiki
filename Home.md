@@ -1,5 +1,5 @@
 # Additional Feature
-**Source Link: _Blog_ - [_The Bloom of Youth_](http://kuangqi.me)  _[<1>](http://kuangqi.me/tricks/hexo-banner-auto-switcher/) [<2>](http://kuangqi.me/tricks/enable-table-of-contents-on-hexo/)_**
+**Source Link: _Blog_ - [_The Bloom of Youth_](http://kuangqi.me)  [_<1>_](http://kuangqi.me/tricks/hexo-banner-auto-switcher/) [_<2>_](http://kuangqi.me/tricks/enable-table-of-contents-on-hexo/)**
 ## 1. Switch Banner Image
     <script> 
         <% if (theme.switch_banner){ %>
