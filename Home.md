@@ -1,17 +1,17 @@
 # Additional Feature
 **Source Link: _Blog_ - [_The Bloom of Youth_](http://kuangqi.me)  [_<1>_](http://kuangqi.me/tricks/hexo-banner-auto-switcher/) [_<2>_](http://kuangqi.me/tricks/enable-table-of-contents-on-hexo/)**
 ## 1. Switch Banner Image
-```Javascript
-    <script> 
-        <% if (theme.switch_banner){ %>
-        var d = new Date();
-        var m = d.getMinutes();
-        var num = Math.ceil((m + 1) / (60 / <%- theme.banner_count %>));
-        document.getElementById("banner").style.backgroundImage = "url(/css/images/banner" + num + ".jpg)";
-        <% } else { %>
-        document.getElementById("banner").style.backgroundImage = "url(/css/images/banner.jpg)";
-        <% } %>
-    </script>
+```js
+<script> 
+    <% if (theme.switch_banner){ %>
+     var d = new Date();
+     var m = d.getMinutes();
+     var num = Math.ceil((m + 1) / (60 / <%- theme.banner_count %>));
+     document.getElementById("banner").style.backgroundImage = "url(/css/images/banner" + num + ".jpg)";
+     <% } else { %>
+     document.getElementById("banner").style.backgroundImage = "url(/css/images/banner.jpg)";
+     <% } %>
+</script>
 ```
 * Save the code to **../layout/_partial/switch-banner.ejs**
 * Place pictures in **../source/css/images/** (_Suggestion: <300 KB each photo_)
@@ -19,37 +19,40 @@
 * Add `<%- partial('switch-banner') %>` to **../layout/_partial/header.ejs**
 * Delete `url(banner-url)` of banner background property (_line 39_) in **../source/css/_partial/header.styl**
 ## 2. Table of Contents
-    <% if (!index && post.toc){ %>
-      <div id="toc" class="toc-article">
+```ejs
+<% if (!index && post.toc){ %>
+    <div id="toc" class="toc-article">
         <strong class="toc-title">Contents</strong>
-          <%- toc(post.content) %>
-      </div>
-    <% } %>
+        <%- toc(post.content) %>
+    </div>
+<% } %>
+```
 * Insert the code before `<%- post.content %>` (_line 22_) into **..\layout\_partial\article.ejs**
 * Add a style of the talbe in **..\source\css\_partial\article.styl**
-       
-      /* Example */
-      .toc-article
-         background #eee
-         border 1px solid #fff
-         border-radius 1px
-         margin 1.5em 0 0.3em 1.5em
-         padding 1.6em 1em 0 1em
-         max-width 28%
-       .toc-title
-         font-size 120%
-       #toc
-         line-height 1em
-         font-size 0.9em
-         float right
-         .toc
-           padding 0
-           margin 1em
-           line-height 1.8em
-           li
-             list-style-type none
-         .toc-child 
-           margin-left 1em
+```css     
+/* Example */
+.toc-article
+  background #eee
+  border 1px solid #fff
+  border-radius 1px
+  margin 1.5em 0 0.3em 1.5em
+  padding 1.6em 1em 0 1em
+  max-width 28%
+.toc-title
+  font-size 120%
+#toc
+  line-height 1em
+  font-size 0.9em
+  float right
+  .toc
+    padding 0
+    margin 1em
+    line-height 1.8em
+    li
+      list-style-type none
+  .toc-child 
+    margin-left 1em
+```
 * Don't forget add `toc: true` to the [front-matter](https://hexo.io/docs/front-matter.html) if you want to set table of contents to the post you writing!
 
 ## 3. Google APIs Replacement for Mainland China
@@ -61,15 +64,17 @@ For PRC or ROK users, [LiveRe](https://livere.com/) is a good choice to replace 
  [Disqus](https://disqus.com/).
 
 ## 5. Optional Social Networking for Share-box
-    // LinkedIn
-    <a href="https://www.linkedin.com/shareArticle?url=' + encodedUrl + '" class="article-share-linkedin" target="_blank" title="LinkedIn"></a>
-    // Tencent
-    <a href="http://connect.qq.com/widget/shareqq/index.html?url=' + encodedUrl + '" class="article-share-qq" target="_blank" title="QQ - TIM"></a>
-    <a href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=' + encodedUrl + '" class="article-share-qq" target="_blank" title="Qzone"></a>
-    // QR Code
-    <a href="http://qr.liantu.com/api.php?text=' + encodedUrl + '" class="article-share-nowechat" target="_blank" title="QRcode"></a>
-    // Weibo
-    <a href="http://service.weibo.com/share/share.php?url=' + encodedUrl + '" class="article-share-weibo" target="_blank" title="Weibo"></a>
-    // Renren
-    <a href="http://share.renren.com/share/buttonshare.do?link=' + encodedUrl + '" class="article-share-renren" target="_blank" title="Renren"></a>
+```js
+// LinkedIn
+<a href="https://www.linkedin.com/shareArticle?url=' + encodedUrl + '" class="article-share-linkedin" target="_blank" title="LinkedIn"></a>
+// Tencent
+<a href="http://connect.qq.com/widget/shareqq/index.html?url=' + encodedUrl + '" class="article-share-qq" target="_blank" title="QQ - TIM"></a>
+<a href="http://sns.qzone.qq.com/cgi-bin/qzshare/cgi_qzshare_onekey?url=' + encodedUrl + '" class="article-share-qq" target="_blank" title="Qzone"></a>
+// QR Code
+<a href="http://qr.liantu.com/api.php?text=' + encodedUrl + '" class="article-share-nowechat" target="_blank" title="QRcode"></a>
+// Weibo
+<a href="http://service.weibo.com/share/share.php?url=' + encodedUrl + '" class="article-share-weibo" target="_blank" title="Weibo"></a>
+// Renren
+<a href="http://share.renren.com/share/buttonshare.do?link=' + encodedUrl + '" class="article-share-renren" target="_blank" title="Renren"></a>
+```
 You can find style and color scheme for share-box here: [Hexo-theme-paperbox](https://github.com/sun11/hexo-theme-paperbox/blob/master/source/css/_partial/article.styl) (_line 360 - 444_)
