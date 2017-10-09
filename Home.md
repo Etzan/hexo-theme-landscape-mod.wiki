@@ -1,6 +1,7 @@
 # Additional Feature
 **Source Link: _Blog_ - [_The Bloom of Youth_](http://kuangqi.me)  [_<1>_](http://kuangqi.me/tricks/hexo-banner-auto-switcher/) [_<2>_](http://kuangqi.me/tricks/enable-table-of-contents-on-hexo/)**
 ## 1. Switch Banner Image
+```Javascript
     <script> 
         <% if (theme.switch_banner){ %>
         var d = new Date();
@@ -11,6 +12,7 @@
         document.getElementById("banner").style.backgroundImage = "url(/css/images/banner.jpg)";
         <% } %>
     </script>
+```
 * Save the code to **../layout/_partial/switch-banner.ejs**
 * Place pictures in **../source/css/images/** (_Suggestion: <300 KB each photo_)
 * Add `banner_count: x` (actual number of images) to **_config.yml** of the theme
