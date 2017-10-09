@@ -64,7 +64,7 @@ For PRC or ROK users, [LiveRe](https://livere.com/) is a good choice to replace 
  [Disqus](https://disqus.com/).
 
 ## 5. Optional Social Networking for Share-box
-```java
+```php
 // LinkedIn
 <a href="https://www.linkedin.com/shareArticle?url=' + encodedUrl + '" class="article-share-linkedin" target="_blank" title="LinkedIn"></a>
 // Tencent
