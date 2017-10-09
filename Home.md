@@ -81,9 +81,9 @@ You can find style and color scheme for share-box here: [Hexo-theme-paperbox](ht
 
 ## 6. Date Format
 * In **..\layout\_partial\archive-post.ejs** (_line 4_)
-  * `date_format: 'MMM D'` e.g. **`Dec 25`** _*Default_
-  * `date_format: 'MM-DD'` e.g. **`12-25`** _*Suggestion_
+  * `date_format: 'MMM D'` e.g. **`Dec 25`** (_*Default_)
+  * `date_format: 'MM-DD'` e.g. **`12-25`** (_*Suggestion_)
 * **..\layout\_widget\archive.ejs** (_line 5_)
-  * `<%- list_archives({show_count: theme.show_count, type: theme.archive_type}) %>` _*Default_
-  * `<%- list_archives({format: 'YYYY-MM'}) %>` _*Suggestion_
+  * `<%- list_archives({show_count: theme.show_count, type: theme.archive_type}) %>` (_*Default_)
+  * `<%- list_archives({format: 'YYYY-MM'}) %>` (_*Suggestion_)
 * [More details](https://www.npmjs.com/package/dateformat)
