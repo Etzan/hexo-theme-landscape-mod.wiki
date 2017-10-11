@@ -120,4 +120,4 @@ Insert a logo image
     -moz-background-size: 50px
     background-size: 50px
 ```
-You may comment out `<h2 id="subtitle-wrap">...</h2>` attribute for conflictless.
+You may comment out `<h2 id="subtitle-wrap">...</h2>` for conflictless.
